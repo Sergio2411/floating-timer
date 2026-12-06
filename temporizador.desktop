@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Temporizador
+GenericName=Temporizador
+Comment=Temporizador flotante siempre visible
+Exec=temporizador
+Icon=temporizador
+Terminal=false
+Categories=Utility;Clock;
+Keywords=temporizador;timer;cuenta;atras;
+StartupNotify=true
+StartupWMClass=temporizador

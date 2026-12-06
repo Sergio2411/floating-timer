@@ -1,0 +1,10 @@
+# Compiled binary & objects
+temporizador
+*.o
+
+# Build/editor artifacts
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.py[cod]
